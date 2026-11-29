@@ -37,6 +37,7 @@ set(TPLGS
 	"glymur/GLYMUR-ASUS-Zenbook-A14-UX3407NA\;GLYMUR-ASUS-Zenbook-A14-UX3407NA\;qcom/glymur/ASUSTeK/UX3407NA\;"
 	"glymur/MAHUA-LENOVO-ThinkPad-T14s-Gen7\;Lenovo-ThinkPad-T14s-Gen-7\;qcom/glymur/LENOVO/22A8\;"
 	"glymur/GLYMUR-ASUS-Zenbook-A16-UX3607OA\;GLYMUR-ASUS-Zenbook-A16-UX3607OA\;qcom/glymur/ASUSTeK/UX3607OA\;"
+	"glymur/GLYMUR-Microsoft-Surface-Laptop-8\;GLYMUR-Microsoft-Surface-Laptop-8\;qcom/glymur\;"
 	"x1e80100/X1E80100-CRD\;X1E001DE-DEVKIT\;qcom/x1e80100\;"
 	"x1e80100/X1E80100-CRD\;X1E80100-MEDION-SPRCHRGD-14-S1\;qcom/x1e80100\;"
 	"x1e80100/X1E80100-Dell-Latitude-7455\;X1E80100-Dell-Inspiron-14p-7441\;qcom/x1e80100/dell/inspiron-14-plus-7441\;"
