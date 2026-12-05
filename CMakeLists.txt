@@ -47,6 +47,7 @@ set(TPLGS
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-ACER-SWIFT-14\;qcom/x1e80100\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-ASUS-Vivobook-S15\;qcom/x1e80100/ASUSTeK/vivobook-s15\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-ASUS-Vivobook-16\;qcom/x1e80100/ASUSTeK/vivobook-16\;"
+	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1P42100-ASUS-Vivobook-S16\;qcom/x1e80100/ASUSTeK/vivobook-s16\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-ASUS-Zenbook-A14\;qcom/x1e80100/ASUSTeK/zenbook-a14\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-HP-OMNIBOOK-X14\;qcom/x1e80100/hp/omnibook-x14\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-LENOVO-Thinkpad-T14s\;qcom/x1e80100/LENOVO/21N1\;"
@@ -73,6 +74,7 @@ set(SKIPSYNC
 	# Not yet in linux-firmware
 	"qcom/x1e80100/LENOVO/21NH"
 	"qcom/x1e80100/LENOVO/83N3"
+	"qcom/x1e80100/ASUSTeK/vivobook-s16"
 )
 
 add_custom_target(topologies ALL)
