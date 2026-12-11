@@ -51,6 +51,7 @@ set(TPLGS
 	"QCS6490-RB3Gen2\;QCS6490-RB3Gen2\;qcom/qcs6490\;"
 	"QCS6490-Thundercomm-RubikPi3\;QCS6490-Thundercomm-RubikPi3\;qcom/qcs6490/Thundercomm/RubikPi3\;"
 	"TALOS-EVK\;TALOS-EVK\;qcom/qcs615\;"
+	"sm8750/SM8750-Lenovo-Y700-Gen4\;Lenovo-Y700-Gen4\;qcom/sm8750\;"
   )
 
 # The list of directories to skip when synchronizing to linux-firmware
