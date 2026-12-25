@@ -27,6 +27,7 @@ set(TPLGS
 	"sm8550/SM8550-HDK\;SM8650-HDK\;qcom/sm8650\;"
 	"sm8550/SM8550-HDK\;SM8750-MTP\;qcom/sm8750\;"
 	"sm8550/SM8550-HDK\;SM8750-QRD\;qcom/sm8750\;"
+	"sm8550/Samsung-Galaxy-Tab-S9\;Samsung-Galaxy-Tab-S9\;qcom/sm8550/Samsung/gts9wifi\;"
 	"sc8280xp/SC8280XP-LENOVO-X13S\;audioreach\;qcom/sc8280xp/LENOVO/21BX\;"
 	"sc8280xp/SC8280XP-MICROSOFT-BLACKROCK\;SC8280XP-MICROSOFT-BLACKROCK\;qcom/sc8280xp/microsoft/blackrock\;"
 	"sc8280xp/SC8280XP-Radxa-Dragon-Q8B\;SC8280XP-Radxa-Dragon-Q8B\;qcom/sc8280xp/radxa/dragon-q8b\;"
@@ -71,6 +72,7 @@ set(SKIPSYNC
 	"qcom/sc7180"
 	"qcom/sm8250"
 	# Not yet in linux-firmware
+	"qcom/sm8550/Samsung/gts9wifi"
 	"qcom/x1e80100/LENOVO/21NH"
 	"qcom/x1e80100/LENOVO/83N3"
 )
