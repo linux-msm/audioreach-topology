@@ -52,6 +52,7 @@ set(TPLGS
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-LENOVO-Thinkpad-T14s\;qcom/x1e80100/LENOVO/21N1\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-LENOVO-ThinkBook-16\;qcom/x1e80100/LENOVO/21NH\;"
 	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-Romulus\;qcom/x1e80100\;"
+	"x1e80100/X1E80100-LENOVO-Thinkpad-T14s\;X1E80100-LENOVO-Ideapad-5\;qcom/x1e80100\;"
 	"x1e80100/X1P42100-Microsoft-Surface-Pro-12in\;X1P42100-Microsoft-Surface-Pro-12in\;qcom/x1e80100\;"
 	"x1e80100/X1E80100-Microsoft-Surface-Pro-11\;X1E80100-Microsoft-Surface-Pro-11\;qcom/x1e80100\;"
 	"x1e80100/X1E80100-LENOVO-Yoga-Slim7x\;X1E80100-LENOVO-Yoga-Slim7x\;qcom/x1e80100/LENOVO/83ED\;"
